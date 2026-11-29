@@ -18,4 +18,6 @@ Reviewed 2026-11-28. All entries are linked research. The public repository cont
 
 ## Adding an asset later
 
+Phase 0.5 records commercial asset candidates and raw-source terms in the [asset manifest](asset-candidates.md). [Godot examples](godot-implementation-notes.md) and [MCP sources](godot-mcp-review.md) are linked for study. The official editor and templates are installed per user outside the repository.
+
 Record its creator, original URL or original recording session, acquisition date, revision/hash, license evidence, permitted commercial derivatives and **public source redistribution**, attribution, edits, repository path or authorized retrieval procedure, and reviewer. A purchasable asset with binary-game distribution terms can still require private source storage. Give authorized collaborators a documented way to acquire it and record the expected hash. If it is essential to opening the project on another machine, prefer an independently authored, publicly shareable source. Apply the same rule to fonts, sounds and generated art with external inputs. Record credits alongside the artifact when anything enters production.

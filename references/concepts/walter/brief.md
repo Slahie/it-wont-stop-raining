@@ -1,0 +1,4 @@
+# Walter Puddles
+
+- **walter-turnaround.png** — Use the [model-sheet direction](../README.md). Front, side and back of a 43-year-old maintenance worker with twelve years of plumbing wear on his kit. Rain-heavy jacket, faded forklift patch, ordinary work trousers, practical boots and a look of professional concern about wet socks. Give him a solid relaxed stance and uneven sleeve folds. Separate face, coat and helmet-free head silhouette in neutral light.
+- **walter-hands.png** — First-person pose board with sleeves and gloves, seen dipping the original bucket, bearing a full pail, pouring over a sill and bracing a wheel on a crest. Draw the bail pivot, compressed palm, bent wrist and strained fabric from the same eye height. Keep the waterline visible above the leading hand even at a wide field of view.

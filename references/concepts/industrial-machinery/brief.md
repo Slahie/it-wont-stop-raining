@@ -1,0 +1,5 @@
+# Industrial systems
+
+- **intake-to-tank.png** — A [cutaway model sheet](../README.md) across a ship intake, pump skid, baffled tank and water converter. Show flange sizes, vibrating mount, turning flywheel and one continuous header. Include a full-tank mechanical flag, power-loss coast and a human figure fitting down the service lane.
+- **automation-deck.png** — High three-quarter view of a drone returning to a launch cradle as a crane lowers storm salvage. Distinguish landing clearance, crane sweep and walking path. Repeat one weathered steel-orange material family and a small number of physical indicators. Show which machinery is working even with the board in grayscale.
+- **planetary-to-divine.png** — Side-by-side industrial cross sections: ocean disintegrator induction ring drawing in a distant front, atmospheric harvester with lightning buffer, divine extractor with pressure bell and containment cell. Use small humans for scale, one labeled flow direction per station and violet/gold only near active supernatural material. Keep power and discharge silhouettes distinct.

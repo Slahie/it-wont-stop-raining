@@ -1,0 +1,5 @@
+# Interface plates
+
+- **helm-and-chart.png** — At 1280×720 show heading-up chart, north indicator, danger cue, boat track, berth and a labeled route-list alternative. Use paper, stenciled type, charcoal ink and an amber focus bar from the [interface spec](../../../docs/09_UI_UX.md). Include a monochrome inset demonstrating shape cues for next buoy and strike.
+- **catalog-and-build.png** — A deck catalog next to a placement preview with footprint, clearance, cost, draft change and wallet result. Three adjacent states show valid, occupied and insufficient materials. Compose real labels at 150% UI scale with a clear focus order. Distinguish shared funds from the selected player's inventory.
+- **campaign-and-comfort.png** — Title, continue/save, host/join and comfort settings as four matching views in one sheet. Include readable privacy/seat count, selected save day and boat, replayable radio subtitle with speaker name, and separate bob, horizon and reduced-lightning controls. Show focused control on a bright storm background and a calm paper-backed menu.

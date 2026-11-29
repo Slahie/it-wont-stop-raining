@@ -2,12 +2,20 @@
 
 ## Preparation boundary
 
-At milestone 0 the repository consists of specifications, planning data and research. Git and a text editor suffice to read it. There is no runtime entry point, dependency installation or game build command. [Project state](PROJECT_STATE.md) records the last verified state. A new **Build this** instruction opens milestone 1.
+Phase 0.5 prepared the Windows toolchain and QA utilities. The game has no runtime entry point yet. On a fresh Windows clone, run the following from the root. The checks use disposable projects outside the workspace.
+
+```powershell
+python tools/setup_godot.py
+python tools/check_toolchain.py
+python tools/check_peers.py
+```
+
+Use the [installation paths and hashes](docs/20_DEVELOPMENT_SETUP.md), [visual and network test commands](docs/21_VISUAL_TESTING.md), [Godot implementation references](references/godot-implementation-notes.md) and [concept briefs](references/concepts/README.md). A new **Build this** instruction opens M1.
 
 ## First authorized implementation session
 
 1. Sync using the [repository workflow](README.md). Inspect files, branch status and recent history. Read the [agent entry point](AGENTS.md). Use the first outstanding gate in the [roadmap](docs/13_DEVELOPMENT_ROADMAP.md).
-2. Check the [engine tradeoff](docs/08_TECHNICAL_ARCHITECTURE.md) and [decision log](docs/16_DESIGN_DECISIONS.md). Select a supported stable Godot 4 patch and matching standard editor/export templates for Windows x64. Record exact version, physics backend, renderer, source and checksum before relying on it. Reuse an installed match when possible. Test the editor, headless peer launch and exported window on the target machine. Capture reproducible commands here once they work.
+2. Reuse the pinned Godot 4.7.2 standard editor and matching templates. Check calibration once per machine and after driver/toolchain changes. Create the game project only when authorized. Use `game/` as the proposed project root so tooling and references stay outside the distributable project. Preserve the [architecture](docs/08_TECHNICAL_ARCHITECTURE.md) and record tested deviations in [decisions](docs/16_DESIGN_DECISIONS.md).
 3. Establish a meter-scale, fixed-tick test scene and an authority process with loopback and LAN peers. Give the host clock, input stream and snapshot stream explicit interfaces. Get a second process observing a timestamped hull before polishing art. Define a deterministic wave query shared by CPU and shader.
 4. Fit the rowboat, probes, rudder, deck contacts and player reference-frame transitions. Reproduce deck walking and jump-to-dock under latency before adding cargo. Record the first failed repro as a regression fixture. Implement the test sequences in [water](docs/06_WATER_AND_SAILING.md) and [networking](docs/17_MULTIPLAYER.md).
 5. Dress one flooded house, the working bucket and a localized water volume. Add storm transition, hull and bucket audio, and the four [visual review views](references/visual-board.md). Connect two through four players including a late join. Measure the complete scene in a release export.

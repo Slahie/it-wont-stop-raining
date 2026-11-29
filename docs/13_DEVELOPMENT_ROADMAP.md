@@ -8,7 +8,7 @@ Inspect the workspace, compare stacks, define economy and authority, create root
 
 ### M1 · Ocean, sailing and multiplayer technical foundation
 
-Depends on M0. Pin engine and export versions. Stand up a listen host, LAN peer and tick trace. Build one shared wave field, multi-probe fishing boat, helm and relative deck controller. Iterate hull silhouette, wake and storm lighting beside the house. Add one flooded house, one drainable recess, functioning bucket, dock, footsteps, rain and hull audio. Deliver a playable dock → drain → reboard circuit. Use [build order](../BUILD.md).
+Depends on M0. Reuse the editor and export versions pinned during phase 0.5. Stand up a listen host, LAN peer and tick trace. Build one shared wave field, multi-probe fishing boat, helm and relative deck controller. Iterate hull silhouette, wake and storm lighting beside the house. Add one flooded house, one drainable recess, functioning bucket, dock, footsteps, rain and hull audio. Deliver a playable dock → drain → reboard circuit. Use [build order](../BUILD.md).
 
 Close on Q01–Q07 and Q13–Q14 for applicable M1 actions, including two to four players aboard, actual LAN on two machines, render captures A–D, one dynamic thunderstorm, probe tolerance and stable 60/30 fps profiles. Walk, jump and collect during a turn. If the deck slips, keep M2 closed. Trial a Steam export as soon as partner access permits and track that evidence separately from LAN.
 

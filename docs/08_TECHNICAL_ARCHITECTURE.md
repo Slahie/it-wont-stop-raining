@@ -1,6 +1,6 @@
 # Technical architecture and persistence
 
-**Workspace finding.** Preparation started in an empty directory without a game engine or existing implementation. **Proposed stack.** Godot 4 stable, Forward+ desktop renderer, Jolt 3D, typed GDScript, native spatial shaders, text scenes/resources, glTF/GLB for art, Windows x64 export. Start with an ENet LAN peer and a loopback authority. Evaluate a SteamNetworkingSockets transport adapter separately. Pin the exact engine patch, export templates and any extension build in M1 after a two-machine smoke test. No custom engine fork is assumed.
+**Workspace finding.** Preparation started in an empty directory without a game engine or existing implementation. **Pinned foundation.** Godot 4.7.2 stable, Forward+ desktop renderer, Jolt 3D, typed GDScript, native spatial shaders, text scenes/resources, glTF/GLB for art, Windows x64 export. Start with an ENet LAN peer and a loopback authority. The [phase 0.5 calibration](20_DEVELOPMENT_SETUP.md) covers the standard editor, matching templates and a local four-process exchange. Evaluate and pin the SteamNetworkingSockets adapter separately after a two-machine export test.
 
 ## Tradeoffs for this game
 

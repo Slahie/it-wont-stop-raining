@@ -17,9 +17,11 @@
 
 ## Open questions and closure evidence
 
+Phase 0.5 resolves the editor/template pin from D01/D07. Godot 4.7.2 standard produced a hardware-rendered Windows export and local four-process ENet exchange. The [setup record](20_DEVELOPMENT_SETUP.md) gives the exact revision. Game-scale engine suitability and the Steam choice remain open.
+
 | Question | Gate / owner | What settles it |
 | --- | --- | --- |
-| Which stable engine patch, exact physics settings and Steam peer binary? | M1 architecture, M7 release | Pin a clean export and test host/client on two machines. Verify peer ABI, Steam account path and notices. |
+| Which tuned physics settings and Steam peer binary work with the pinned engine? | M1 architecture, M7 release | Test the game host/client on two machines. Verify peer ABI, account path and notices. |
 | How much horizontal wave displacement survives near-boat parity and floor GPU budget? | M1 water | Record Q01/Q02 and GPU traces for matched Gerstner and simplified variants. |
 | Are copied deck collisions necessary for predicted players? | M1 movement | Compare surface seams, turn/reboard traces and drift in profiles B/C. |
 | Which hardware floor and late hull limits are supportable? | M3/M5 performance, M7 final | Run four distant players and full machine fixture on physical candidates. |

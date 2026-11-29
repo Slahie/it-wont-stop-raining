@@ -8,6 +8,8 @@ This repository contains the development blueprint. Start with [current project 
 
 For Claude Code, open the clone and use [CLAUDE.md](CLAUDE.md). Other coding agents start with [AGENTS.md](AGENTS.md).
 
+For a new Windows workstation, follow the [verified Godot setup](docs/20_DEVELOPMENT_SETUP.md). The [visual and multiplayer QA runbook](docs/21_VISUAL_TESTING.md) includes checks that work before the game exists.
+
 ## Find a specification
 
 | Question | Authoritative documents |

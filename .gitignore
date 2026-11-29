@@ -13,3 +13,5 @@ steam_appid.txt
 *.pfx
 *.p12
 *.log
+__pycache__/
+.venv/

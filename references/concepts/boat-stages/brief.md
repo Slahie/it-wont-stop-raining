@@ -1,0 +1,9 @@
+# Five refits of Walter's boat
+
+Make five separate plates using the [shared direction](../README.md). Each plate has the same port-side three-quarter view, a smaller overhead plan, waterline, 1.75 m figure and walking route. Preserve the patched original transom and yellow bucket hook. Use the preceding approved plate as the continuity reference.
+
+- **01-rowboat.png** — A fishing skiff with a flared bow, uneven plank ends, rubber fenders, crate, oar, emergency radio and a molded yellow bucket. Clear standing space for four people. Give the old repair its own outline at the stern. Stage it at the warm window of the house on an ordinary rainy morning.
+- **02-floating-workshop.png** — Widen that hull with timber side floats. Fit a low canvas bunk shelter, workbench, baffled barrel, electric pump and small outboard. Show a crew member at the helm looking past the roof. Reveal where the new float meets the original planking and how someone reaches the water ladder.
+- **03-salvage-vessel.png** — Reinforce the same waist in painted steel, add a crooked-elbow crane, dive ladder, generator room and low tanks. Show a heavy cable under load and one person as a scale cue beside the hook. The stepped work deck should have a clear load path and a separate walking lane.
+- **04-ocean-drainer.png** — Extend to multiple decks with a central pipe header, converter bank, drone bay, radar, lightning mast and broad engines. Show where raw water enters, a transparent fill band and an outlet. Compose in side light so connected machinery reads as distinct stations. The player can still find the original transom from above.
+- **05-godkiller.png** — Armor the accumulated vessel and fit atmospheric thrusters, storm shields and huge induction rings. Carry the old palette under violet storm shadows and gold light from above. Give the camera a route from the original hook to the celestial intake. Inset the same ship lifted clear of the water with its lower hull visible.

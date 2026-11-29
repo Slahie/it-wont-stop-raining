@@ -1,5 +1,7 @@
 # Instructions for the next development session
 
+On a fresh machine use the [pinned setup](docs/20_DEVELOPMENT_SETUP.md). For M1 use the [native input, runtime properties, PNG and four-peer procedures](docs/21_VISUAL_TESTING.md). Consult [Godot implementation examples](references/godot-implementation-notes.md) before building a subsystem and the [concept briefs](references/concepts/README.md) before generating imagery. Record calibration and gameplay evidence separately.
+
 1. Inspect the working tree, tracked files, current branch, upstream, dirty changes and any applicable local instructions. Preserve existing work and respect workspace permissions and newer explicit user instructions.
 2. Read [BUILD.md](BUILD.md), [PROJECT_STATE.md](PROJECT_STATE.md), [master design](docs/01_GAME_DESIGN.md), [art direction](docs/07_ART_DIRECTION.md), [architecture](docs/08_TECHNICAL_ARCHITECTURE.md), [multiplayer](docs/17_MULTIPLAYER.md) and [roadmap](docs/13_DEVELOPMENT_ROADMAP.md). Follow the active milestone's system documents and [QA protocols](docs/14_QUALITY_ASSURANCE.md).
 3. **“Build this” authorizes beginning or resuming the first incomplete milestone.** Use the documented decisions directly. Advance the smallest playable increment with the same host authority in solo and co-op. Keep changes compatible with working features and saves. Prefer targeted fixes to rewrites.

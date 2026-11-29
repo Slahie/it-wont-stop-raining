@@ -1,0 +1,6 @@
+# Flooded locations
+
+- **house-recess.png** — Use the [location direction](../README.md). Matched before/after view of Walter's narrow 0.4 m² utility recess under a warm bulb. Establish six 8 L scoops by exposing 12 cm of plaster and a hatch handle. Show an isolated collection drum and reachable exit upstairs. Keep the handle visible at 720p.
+- **neighborhood-approach.png** — Eye-height from the skiff: submerged porches, a roof radio, floating chair and store berth. Let one warm window lead through rainy slate distance. Use a repeated siding/window kit with different roof heights and a return path marked by the old tide line.
+- **drowned-city.png** — Flooded loading bay and municipal lift pit below rooftop shops. Frame steel bands and orange crane light against cool towers. Show a safe mooring and a flight of steps emerging as the pump empties the site. Make the winding's recovery path physically plausible.
+- **open-ocean-wreck.png** — A listing survey vessel behind a diagonal crest, suspended cable winding down into a cargo bay. Use strong horizon separation, a relit recovery buoy, sheltered approach and containers whose motion reads from the helm. Put a person near the load for scale.
