@@ -1,0 +1,21 @@
+# Interface and accessibility
+
+The player lives aboard a working boat. Give daily information a place they can point to. Duplicate critical readings in an accessible interface reachable from anywhere. Menus use warm paper, charcoal type, a restrained amber selection bar, plain symbols and visible focus. Reserve violet and gold for supernatural sources. Prefer a legible humanist sans for body text and tabular numerals for gauges. Scale UI independently of resolution.
+
+| Flow | What the player sees and can do | Failure and co-op behavior |
+| --- | --- | --- |
+| Title → campaigns | Continue names the save, day, region and host. New Solo and Host share campaign selection. Hosting adds privacy and seat settings. Join opens friend/invite flow. | Incompatible build names both versions. A full lobby or missing host offers refresh/back. Preserve selected campaign. |
+| Save selection → recovery | Slot shows generation time, ship thumbnail and chapter. Recover previous generation with time and rollback preview. | Confirm overwrites. On a corrupt latest generation explain the selected recovery. A joining client chooses a character, never a host save file. |
+| Pause → settings | Resume, journal, controls, audiovisual, accessibility and session. Solo may pause simulation. Online overlay says the world continues. | Host can save and close with a notice. Client can leave with inventory custody explained. |
+| First-person → inventory | Contextual verb with remapped input, small hotbar on change, held capacity. Backpack shows individual slots. The ship locker and wallet carry shared labels. | Busy item shows current user. Pending action resolves from a host receipt. Show actual remaining amount if source emptied. |
+| Deck bench → construction | Category, footprint, sockets, rotation, cost, mass, power, access and a before/after draft mark. Preview change before confirming. | Stripe invalid cells and name the exact obstacle. A racing edit restores selection and returns costs unchanged. |
+| Catalog → upgrade/research | Show physical size, rate in L/s, storage in L, kW load, dependencies and what action becomes possible. Confirm shared spending with the configured threshold. | Unaffordable price shows missing quantity and a reachable source. Pending purchase is idempotent. |
+| Chart/radar → navigation | Heading-up or north-up chart, route risk, safe berth, players, weather arrows and a numbered/list view. Any player can propose a route. | Show transit readiness at the edge. Keep a readable route cue in fog and allow opt-in marker contrast. |
+| Radio/clock → objectives | Remaining days, forecast, current chapter task, recent global elimination, optional local lead. Replay transcripts from a short log. | Sleeping and chapter transitions announce once. Late join gets a concise recap. A boat visitor can dismiss a broadcast locally. |
+| Tank/panel → machinery | Needle, labeled bands, flow arrow, current vs rated throughput, raw/processed/eliminated totals with units. | Pair color with icons, text and distinct sounds for full, idle, jammed and unpowered. |
+
+## Personal settings and acceptance
+
+Offer horizontal FOV with preview (proposed 70–110° at 16:9), sensitivity, invert axis, remappable movement/use and held actions, sprint/use toggle, subtitle size, speaker labels and opaque backing. Give bob, shake, camera roll follow, motion blur, spray overlays and lightning intensity individual controls. Provide a fixed-horizon preset, persistent center dot, reduced flashes and calm menu transitions. Separate comfort settings from authoritative sailing and hazard timings. Support UI scale through 150% and high-contrast, shape-coded objectives. Let players set master, dialogue/radio, weather, machinery/SFX and music independently.
+
+Test with pointer and keyboard focus, all key actions rebound, 720p at largest UI, a bright window behind a gauge, a dark storm and four names near one helm. With audio muted and reduced flashes on, a tester must still identify incoming lightning, the next route, pump starvation and a failed purchase. With the HUD minimized, the boat radio, clock, chart and tank remain usable. [Art bible](07_ART_DIRECTION.md) · [audio](10_AUDIO_DESIGN.md) · [QA](14_QUALITY_ASSURANCE.md).

@@ -1,0 +1,22 @@
+id,tier,item,kind,credits,materials,nimbus,rate_l_s,buffer_l,draw_kw,supply_kw,unlock
+plastic_bucket,1,Original plastic bucket,collector,0,0,0,2,8,0,0,house
+wide_bucket,1,Improved bucket insert,collector,32,0,0,4,16,0,0,relief_dock
+hand_pump,1,Lever suction pump,collector,80,2,0,8,32,0,0,relief_dock
+wet_vac,2,Powered wet vacuum,collector,160,4,0,16,120,1,0,city_winding
+extractor_gun,2,Portable extraction gun,collector,240,6,0,32,240,2,0,city_winding
+barrel,2,Baffled storage barrel,storage,60,4,0,0,480,0,0,city_winding
+industrial_hose,3,Industrial extraction hose,collector,640,10,1,128,512,4,0,survey_core
+motor_drain,3,Motorized drainage skid,collector,900,12,1,256,1024,6,0,survey_core
+suction_cannon,3,Ship mounted suction cannon,collector,1200,16,2,512,2048,8,0,survey_core
+tank_bank,3,High capacity tank bank,storage,300,8,0,0,8192,0,0,survey_core
+pump_bank,4,Large automatic pump bank,collector,2400,24,3,1024,4096,16,0,relay_ring
+drone,4,Extraction drone,collector,1600,16,2,256,1024,4,0,relay_ring
+converter,4,Industrial water converter,processor,1800,16,2,2048,8192,8,0,relay_ring
+auto_plant,4,Automated processing facility,processor,3200,24,4,4096,16384,16,0,relay_ring
+ocean_unit,5,Ocean disintegrator,integrated,6400,36,6,32768,131072,48,0,eye_vanes
+moisture_harvester,5,Atmospheric moisture harvester,collector,4200,24,4,16384,65536,24,0,eye_vanes
+lightning_collector,5,Lightning energy collector,generator,3000,20,3,0,0,0,64,eye_vanes
+storm_cannon,5,Storm disintegration cannon,integrated,9600,48,8,65536,262144,64,0,eye_vanes
+divine_extractor,6,Divine matter extractor,integrated,18000,60,12,1048576,4194304,96,0,source_chart
+containment,6,Supernatural storm containment,storage,8000,36,6,0,16777216,8,0,source_chart
+almighty_bucket,6,Almighty Bucket retrofit,finisher,0,0,0,0,8,0,0,source_isolated

@@ -1,0 +1,15 @@
+# Machine-local files and credentials
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+.godot/
+.import/
+build/
+exports/
+export_credentials.cfg
+steam_appid.txt
+*.pfx
+*.p12
+*.log
