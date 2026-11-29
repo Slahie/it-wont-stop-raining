@@ -1,6 +1,6 @@
 # Project state
 
-Updated 2026-11-28. **Current milestone 0 · Project preparation.** The first implementation milestone is **M1 · Ocean, sailing and multiplayer technical foundation**. A future “Build this” starts with [BUILD.md](BUILD.md).
+Updated 2026-11-28. **Current milestone 0 · Project preparation complete.** The first implementation milestone is **M1 · Ocean, sailing and multiplayer technical foundation**. A future “Build this” starts with [BUILD.md](BUILD.md).
 
 | Area | Last known state |
 | --- | --- |
@@ -22,5 +22,7 @@ Updated 2026-11-28. **Current milestone 0 · Project preparation.** The first im
 
 ## History and evidence
 
-- 2026-11-28 · Inspected the empty workspace and prepared the M0 blueprint. Created the public repository for the requested Git workflow. The next session begins with the M1 foundation after preparation verification.
+- 2026-11-28 · Inspected the empty workspace and prepared the M0 blueprint. Created the public repository for the requested Git workflow. M1 is the first incomplete development gate.
+- M0 verification on Windows at `185d4f9` passed from both the workspace and a fresh HTTPS clone made with the Git credential helper disabled. Checked all 24 required files, all 139 relative document links including exact filename case, all 21 equipment IDs, tier multipliers, sample water arithmetic, eight milestones and sixteen QA cards. All 30 external reference URLs returned HTTP 200. The 29 tracked files contain no game implementation.
+- GitHub reports public visibility and default branch `main`. The clean clone tracked `origin/main` and passed `git fsck --full`. This verification used two working copies on one Windows machine. Physical second-machine tests are part of M1.
 - Future handoffs should append the change, exact tested revision, test commands, machine/peer count, measured result, evidence location and outstanding checks. Keep this page short and put detailed design changes in their owning documents.
