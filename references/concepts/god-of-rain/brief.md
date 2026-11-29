@@ -1,4 +1,6 @@
 # God of Rain
 
+Open the approved board before designing the god's silhouette, storm effects or encounter lighting. Inspect the cloud shoulders, broad hands, descending sheets of water, distant crown silhouette and violet backlight above the warm deck. Use those cues in the Heavens. The painted neighborhood scene, phase captions and checklist are illustration annotations. The written finale defines the location, encounter sequence, supply line and last drop. [God of Rain](God%20of%20Rain_%20Final%20Boss%20Concept%20Board.png) · [Finale specification](../../../docs/12_FINAL_BOSS.md)
+
 - **mantle-and-source.png** — Use the [cinematic direction](../README.md). Form the god from cloud, water and lightning. A heavy arm crosses the ship's bow while a gold tube pulses upstream behind it. Show three stages of draining in one silhouette sequence: surface bands, exposed ribs and supply connection. Keep the valve ring and safe lane legible against the body.
 - **last-drop.png** — Intimate eye-level frame of the old pail beneath a suspended nozzle, with a single droplet reflecting returning sunlight. A tiny strip of the exhausted industrial deck gives scale. In a small companion frame mirror the composition at Walter's familiar kitchen faucet. Preserve the same handle wear from the opening study.

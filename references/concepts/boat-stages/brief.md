@@ -1,6 +1,12 @@
 # Five refits of Walter's boat
 
-Make five separate plates using the [shared direction](../README.md). Each plate has the same port-side three-quarter view, a smaller overhead plan, waterline, 1.75 m figure and walking route. Preserve the patched original transom and yellow bucket hook. Use the preceding approved plate as the continuity reference.
+Open all three approved boards before designing hulls, snap modules, cabins or machinery. Inspect the orthographic views for human-scale access and the interior panels for the contrast between shelter and storm.
+
+- **Starter skiff.** Carry forward the flared bow, low freeboard, exposed ribs, weathered planking, chipped red rail and small cluster of practical gear. [Weathered Starter Skiff](Weathered%20Starter%20Skiff%20Concept%20Board.png)
+- **Midgame.** Use the segmented flotation, framed deck bays, stairs and open walkway to study how a small crew can work around tanks and a sheltered wheelhouse. [Tier 3 Midgame Boat](Tier%203%20Midgame%20Boat%20Concept%20Board.png)
+- **Endgame.** Use the stepped superstructure, crane reach, tank banks and pipe runs to show industrial scale. Read the bridge, plant, bunks and workshop as examples of how an inhabited ship feels. [The Godkiller](The%20Godkiller_%20Endgame%20Extraction%20Vessel.png)
+
+The boards show possible player builds. Use their proportions and material cues while preserving the original keel, patched transom and yellow bucket hook through the five milestones. Players choose compatible modules and placement. Size callouts, deck plans and depicted equipment such as the solar arrays or helipad are visual annotations. The written construction and progression rules govern placement, clearance, capabilities and player support. For any additional plate, show an overhead plan, a waterline, a 1.75 m figure and a walking route. [Shared direction](../README.md) · [Boat construction](../../../docs/05_BOAT_CONSTRUCTION.md)
 
 - **01-rowboat.png** — A fishing skiff with a flared bow, uneven plank ends, rubber fenders, crate, oar, emergency radio and a molded yellow bucket. Clear standing space for four people. Give the old repair its own outline at the stern. Stage it at the warm window of the house on an ordinary rainy morning.
 - **02-floating-workshop.png** — Widen that hull with timber side floats. Fit a low canvas bunk shelter, workbench, baffled barrel, electric pump and small outboard. Show a crew member at the helm looking past the roof. Reveal where the new float meets the original planking and how someone reaches the water ladder.

@@ -1,6 +1,22 @@
 # Reference and rights manifest
 
-Reviewed 2026-11-28. All entries are linked research. The public repository contains original planning text and data. No third-party binary, SDK, screenshot, sound, model, video, skill or reference code was ingested. “Candidate” below means further license and build review is required before shipping.
+Reviewed 2026-11-28. Owner-approved concept illustrations are cataloged below alongside linked research. “Candidate” means further license and build review is required before shipping.
+
+## Owner-approved visual references
+
+The owner supplied these PNGs and authorized their publication in this public repository as project art direction. They are concept illustrations for reference review. Actual game captures provide QA evidence. Creator or generation details, source inputs and terms for reuse beyond this repository are unrecorded. Record those details before using the PNGs in game exports or other distributed media. See the [concept index](concepts/README.md) for the pre-implementation review and the [asset manifest](asset-candidates.md) for production candidates.
+
+| Image | Approved reference use |
+| --- | --- |
+| [Bucket Against the Endless Storm](concepts/ocean-weather/Bucket%20Against%20the%20Endless%20Storm.png) | Storm, wave form, wet materials, first-person bucket grip and warm light against the ocean. |
+| [Storm-Flooded Neighborhood at Midnight](concepts/flooded-environments/Storm-Flooded%20Neighborhood%20at%20Midnight.png) | Neighborhood massing, warm windows and porch lighting, debris and storm reflections. |
+| [Weathered Starter Skiff](concepts/boat-stages/Weathered%20Starter%20Skiff%20Concept%20Board.png) | Skiff proportions, plank construction, wear and practical gear grouping. |
+| [Tier 3 Midgame Boat](concepts/boat-stages/Tier%203%20Midgame%20Boat%20Concept%20Board.png) | Modular growth, visible circulation, warm interiors and early industrial assemblies. |
+| [The Godkiller](concepts/boat-stages/The%20Godkiller_%20Endgame%20Extraction%20Vessel.png) | Endgame scale, crane and plant silhouettes, modular bays and inhabited work spaces. |
+| [Walter Puddles](concepts/walter/Walter%20Puddles%20Character%20Concept%20Sheet.png) | Stylized rainwear, expressions, poses, material cues and tool handling. |
+| [God of Rain](concepts/god-of-rain/God%20of%20Rain_%20Final%20Boss%20Concept%20Board.png) | Storm-body scale, silhouette, cascading water and light hierarchy. |
+
+## Linked research
 
 | Source and material reviewed | Rights / production status | Intended use |
 | --- | --- | --- |

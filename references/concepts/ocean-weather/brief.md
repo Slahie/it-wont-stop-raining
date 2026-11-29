@@ -1,6 +1,8 @@
 # Ocean and weather
 
-Append each prompt to the [shared art direction](../README.md).
+Open the approved storm and neighborhood images before designing the ocean shader, weather lighting or first-person bucket framing. Inspect dark teal troughs, broad rising wave faces, white breaking edges and separate rain streaks. Find the broken amber reflections leading to the houses. Carry the cool storm and warm shelter contrast into the render, then verify wave contact and navigation visibility in motion. [Bucket Against the Endless Storm](Bucket%20Against%20the%20Endless%20Storm.png) · [Flooded neighborhood](../flooded-environments/Storm-Flooded%20Neighborhood%20at%20Midnight.png)
+
+Use the [shared art direction](../README.md) for the remaining camera and motion studies.
 
 - **helm-swell.png** — Frame from a 1.65 m standing eye above a timber skiff deck. Aim the left rail toward a warm amber house window. Show one long diagonal swell lifting the bow, overlapping medium chop and fine rain texture. Slate sky and green-gray troughs, with a readable horizon behind the house. Leave the wheel hand and approach buoy distinct at thumbnail size.
 - **waterline-section.png** — Paired above- and below-water frames from beside the same fender, at the same tide. Show the painted draft stripe, compressed white foam touching the hull, underwater color absorption, air bubbles and a usable ladder. Match camera heading and the crest profile across frames so the artist can locate the physical surface.

@@ -1,5 +1,7 @@
 # Handheld tools
 
+Open the approved first-person storm image and Walter sheet before designing the bucket or its handling. Inspect the thick yellow rim, wire bail, worn handle and contrast between wet plastic and gloves. Use Walter's pose studies for carried weight and pickup. Keep enough open sightline above the tool to read the water and route. [First-person bucket](../ocean-weather/Bucket%20Against%20the%20Endless%20Storm.png) · [Walter pose studies](../walter/Walter%20Puddles%20Character%20Concept%20Sheet.png)
+
 - **bucket-lineage.png** — Three close-up studies on the [model-sheet ground](../README.md). Original cheap yellow pail with a warped rim, worn metal bail and stamped fill bands; wider retrofit insert retaining the handle; late containment retrofit retaining the original plastic below a restrained gold collar. Show empty/full lip, pour direction and first-person grip. Each should read as the same household object.
 - **portable-extraction.png** — Align a lever suction pump, powered wet vacuum and portable extraction gun on one bench at a common scale. Contrast hand leverage, electric motor and directed suction by silhouette. Show dirty-gray intake water, clear capacity bands, battery placement, working/off states and gloved trigger reach.
 - **industrial-handling.png** — First-person industrial hose coupling lifted over a rail. In three detail vignettes show soft hose at rest, ribs straightening under flow and the operator releasing a clog. Add warm witness marks at the grip and keep the stream visible against the water surface.
